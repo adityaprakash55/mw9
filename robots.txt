@@ -1,0 +1,31 @@
+# robots.txt for https://mathongodiscount.vercel.app
+User-agent: *
+Allow: /
+
+# Explicitly invite AI search crawlers for maximum Generative Engine Optimization (GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Sitemap
+Sitemap: https://mathongodiscount.vercel.app/sitemap.xml
