@@ -1,7 +1,7 @@
 {
-  "name": "MathonGo Discount Portal & JEE Mock Analyzer",
-  "short_name": "MathonGo Deals",
-  "description": "Verified MathonGo coupon code MG27WFX for flat ₹4,000 OFF on Quizrr JEE Main, Advanced, and NEET test series.",
+  "name": "MathonGo Coupons & JEE Mock Analyzer",
+  "short_name": "MathonGo Coupons",
+  "description": "Verified MathonGo coupons & code MG27WFX for flat ₹4,000 OFF on Quizrr JEE Main, Advanced, and NEET test series.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F8FAFC",
@@ -13,13 +13,18 @@
       "type": "image/png"
     },
     {
+      "src": "/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
       "src": "/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
       "src": "/logo.png",
-      "sizes": "256x256",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     }

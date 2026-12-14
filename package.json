@@ -1,0 +1,13 @@
+{
+  "name": "mathongo-coupons-ssr",
+  "version": "1.0.0",
+  "description": "Server-side rendered MathonGo Coupons & Quizrr Discount Portal (Code: MG27WFX)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/verify-ssr.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
